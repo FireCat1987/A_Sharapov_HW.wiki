@@ -20,7 +20,7 @@
 
 
 
-## Useful links
+## Полезные ссылки
 [Хорошая книга по основам Java](https://vk.com/wall-54530371_1604)
 
 [Экспресс курс-шпаргалка](http://developer.alexanderklimov.ru/android/java/java.php)
