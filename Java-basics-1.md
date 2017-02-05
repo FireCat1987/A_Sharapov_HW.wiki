@@ -141,6 +141,10 @@ for (int i = 0; i < nums.length; i++){
 }
 ```
 
+## Массивы
+
+Отличная статья на Metanit.com -> [ссылка](http://metanit.com/java/tutorial/2.4.php)
+
 ## Полезные ссылки
 [Хорошая книга по основам Java](https://vk.com/wall-54530371_1604)
 
